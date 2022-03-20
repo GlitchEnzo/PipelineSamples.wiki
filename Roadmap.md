@@ -1,0 +1,83 @@
+- Add settings option to disable GPU validation
+	- Hopefully the built-in Pipeline validation becomes good enough to no longer need the validation layer
+- Recent files list
+- Setting to auto-open last opened project
+- Add better validation for incorrect PSO, RootSignature, DescHeaps, and DescTables
+	- Unfortunately, we can't rely on the Validation Layer for this. We need to monitor and maintain our own state of the CmdList (bleh!)
+- Stop the saving and loading of shaders from continually adding a new line to the end of the files
+- Add ability to import a RenderDoc capture
+- Add ability to export a C++ project (or maybe just a single .cpp file)
+- Add ability to export an Unreal RHI .cpp file
+- Add ability to export a Unity Scriptable Render Pipeline .cs file
+- DXGI Format feature support grid
+- Improved Matrix support
+	- 4 rows of float4s instead of one row of 16 floats
+	- Matrix widgets that visualize view frustums (projection) and eye look at vectors (view)
+- Create simple tutorial videos
+	- High level overview of features
+	- Introduction & UI walkthrough
+	- How to make a simple triangle from scratch
+- Play/Stop button
+	- Resets time
+- Init action list
+- Group Actions
+	- Actions that hold a list of other Actions
+- Deterministic serialization
+	- Sort the resouces by GUID before saving
+		- How will this affect the sorting in the Resources window?
+- Add a Hex Editor mode to the Buffer Data editor
+- Add a simple image editor to the Buffer Data editor
+	- Single pixel color at a time
+- Mouse input
+	- Relative to main Pipeline window?
+	- Relative to "Render Output" window, SRV window, something else???
+- Detect if the project is unsaved (dirty) and mark it in the title bar
+- Remember window positions, sizes, and open/closed states between runs
+	- Currently it resets Render Output, Render Loop, Log, Resources, and Graphics Features back to their default positions and always opens them
+	- All other window _positions_ should be remembered via the .ini file, but they will not reopen by default
+- Camera creation helpers
+	- Buffers and CBVs that are updated with mouse deltas
+	- Perhaps have special Action to fill a matrix based on mouse deltas (feels a bit too "game enginey")
+		- It would be better to create generic Actions that dispatch a generated (and editable) compute shader that does this
+		- Upload CBV with mouse deltas, update UAV containing camera matrix, use that UAV as a CBV in the rendering Actions
+- Add in all remaining Actions and Resources
+	- Some are much lower in priority, but the goal is to have as close to 100% coverage as possible
+	- Some CommandList methods are for PIX-only, which excludes them from Pipeline
+- Set default sizes and docking locations for windows
+	- Where should Resource editors open?
+		- On top of the Resources list window?
+		- On top of other open Resource editors? 
+		- In the "empty" remaining space in the main window (if any)?
+		- In a set "middle-top" space where the current "Render Output" lives (to be SRV/RTV visualizer in the future)
+- Fbx support
+- Audio support
+	- Import a WAV file as a byte buffer
+- Xbox support
+	- Perhaps a UWP version to allow Pipline to run on retail Xboxes
+	- Otherwise a "native" Xbox platform target that requires a devkit (not many users)
+	- How do you save and "share" your projects?
+- Keyboard input
+- Gamepad input
+- Fix all compiler warnings
+- Remove DirectXMesh
+- Remove DirectXTex
+- Multiple parallel command lists support
+	- This _might_ already be supported, but a different UI for explicitly showing it might improve it greatly
+- Multithreaded support
+	- Perhaps a new parent that holds multiple actions, where each parent runs on its own thread
+- Loop Actions
+	- Actions that perform a list of Actions a given number of times
+- "Get/Set Variable" Actions
+	- Actions that get a variable and store it somewhere that other Actions can access somehow
+	- This can get complicated and ugly
+	- This is sounding increasingly like "visual scripting"
+- Handle Device resets
+	- These can be caused by errors in the rendering loop, which could cause an infinite reset loop if not handled correctly
+- Ability to "export" buffers as PNGs, JPGs, DDSs, WAVS, etc
+- Undo/Redo support
+- Themes & Styles
+	- Have Edit and Add buttons respect the style settings
+	- Create Unreal (UE5) theme
+	- Create Unity theme
+- Update imgui srv index once a valid state is set on backing resource
+- ComboBox with ability to type in value
