@@ -1,3 +1,21 @@
+### 0.2.0 - March 20, 2022
+- Added new Generate menu item for the Resources window and Resources menu item
+- Added ability to generate screenspace quad vertices, vertex buffer, vertex buffer view, and input layout
+- Added ability to generate unit cube vertices, vertex buffer, vertex buffer view, and input layout
+- Added more descriptive log message errors for failed PSO creation
+- Added validation to SubresourceData
+- Fixed shader editor font not being set properly
+- Fixed crash when serializing a Sampler with no DescHeap set
+- Fixed crash caused by deleting Resources from the Resources Window
+- Fixed UpdateSubresources serialization & deserialization
+- Fixed SubresourceData serialization & deserialization
+- Fixed infinite loops caused by changing the InputLayout SemanticName
+- Fixed VertexBufferView not getting updated when the backing Resource changed
+- Fixed the changing of the selected InputLayout in the PSO UI not actually changing the PSO
+- Fixed Save As window appending the ppln file extension strangely
+- Fixed Deleting of Resources not deleting their backing files (.bin & .hlsl)
+- Hid "The runtime will use a default no-op pipeline state" validation errors since they would spam the log and hide the actual error message
+
 ### 0.1.0 - March 6, 2022
 - Added Settings window
 - Added Resources menu item to Create/Import resources
