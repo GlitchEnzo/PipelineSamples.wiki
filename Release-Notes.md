@@ -1,3 +1,13 @@
+### 0.3.0 - May 23, 2022
+- Added Init Events window to allow for Events that are only run once, before the Event Loop is run
+- Added Group Events that are used to contain other events, including child Group Events
+	- Group Events have custom user-editable names to provide descriptive text for what the Group is doing
+- Improved Event drag and drop 
+	- There are no longer tiny drop targets between Events that are hard to hit 
+	- Events can be dragged and dropped between the Event Loop and Init Events windows
+	- Drag and drop works with Groups
+- Improved serialization by outputing NULL for any null objects
+
 ### 0.2.0 - March 20, 2022
 - Added new Generate menu item for the Resources window and Resources menu item
 - Added ability to generate screenspace quad vertices, vertex buffer, vertex buffer view, and input layout
