@@ -19,9 +19,6 @@
 	- How to make a simple triangle from scratch
 - Play/Stop button
 	- Resets time
-- Init action list
-- Group Actions
-	- Actions that hold a list of other Actions
 - Deterministic serialization
 	- Sort the resouces by GUID before saving
 		- How will this affect the sorting in the Resources window?
