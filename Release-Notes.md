@@ -7,9 +7,9 @@
 - Added support for tracking recent projects including an option in the _Settings_ to auto-open the most recent project by default
 - Added Screenspace Quad template project for fullscreen pixel shader projects
 - Added new Actions
-        - SetGraphicsRootConstantBufferView
-        - SetGraphicsRootShaderResourceView
-        - SetGraphicsRootUnorderedAccessView
+	- SetGraphicsRootConstantBufferView
+	- SetGraphicsRootShaderResourceView
+	- SetGraphicsRootUnorderedAccessView
 - Significantly improved UnorderedAccessView (UAV) support
 - Added DepthStencil support to ResourceClearValue
 - Optimized BufferData updating (with time and input)
@@ -19,10 +19,10 @@
 - Fixed several widget style scaling & resizing issues
 - Fixed minor font pathing issue (when launching on Linux via Proton)
 - Updated third party dependencies
-        - Updated DirectXMesh
-        - Updated DirectXTex
-        - Updated D3D12 Agility SDK to 1.606.4
-        - Updated PugiXML
+	- Updated DirectXMesh
+	- Updated DirectXTex
+	- Updated D3D12 Agility SDK to 1.606.4
+	- PugiXML
 
 ### 0.3.0 - May 23, 2022
 - Added Init Events window to allow for Events that are only run once, before the Event Loop is run
