@@ -1,3 +1,29 @@
+### 0.4.0 - July 4, 2023
+- Added Mouse and Keyboard input support for shaders
+        - Uses the new [GameInput](https://learn.microsoft.com/en-us/gaming/gdk/_content/gc/input/overviews/input-overview) API from Microsoft (which replaces XInput)
+- Added the _Format Feature Support_ window to show all of the DXGI formats and their support on the current PC/GPU
+- Added simple hex editor for Buffer Data
+- Added visualization for Descriptor Heaps that shows what descriptors (views) are claiming which heap slots
+- Added support for tracking recent projects including an option in the _Settings_ to auto-open the most recent project by default
+- Added Screenspace Quad template project for fullscreen pixel shader projects
+- Added new Actions
+        - SetGraphicsRootConstantBufferView
+        - SetGraphicsRootShaderResourceView
+        - SetGraphicsRootUnorderedAccessView
+- Significantly improved UnorderedAccessView (UAV) support
+- Added DepthStencil support to ResourceClearValue
+- Optimized BufferData updating (with time and input)
+- Exposed shader Entry Point to the user via the UI
+- Added Windows DPI Awareness to prevent Windows from auto-scaling the window
+- Added ability to scale the UI in the _Settings_ to allow users to zoom the GUI in/out as desired
+- Fixed several widget style scaling & resizing issues
+- Fixed minor font pathing issue (when launching on Linux via Proton)
+- Updated third party dependencies
+        - Updated DirectXMesh
+        - Updated DirectXTex
+        - Updated D3D12 Agility SDK to 1.606.4
+        - Updated PugiXML
+
 ### 0.3.0 - May 23, 2022
 - Added Init Events window to allow for Events that are only run once, before the Event Loop is run
 - Added Group Events that are used to contain other events, including child Group Events
