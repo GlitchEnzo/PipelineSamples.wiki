@@ -1,7 +1,11 @@
+- Add "common" shaders that are provided by Pipeline and can be easily included in any project
+- Add helpful common shaders
+	- Vertex input layout
+	- Phyics - collision detection and response
+	- Compute drawing - lines, circles, and boxes
+	- Indirect drawing
 - Add settings option to disable GPU validation
 	- Hopefully the built-in Pipeline validation becomes good enough to no longer need the validation layer
-- Recent files list
-- Setting to auto-open last opened project
 - Add better validation for incorrect PSO, RootSignature, DescHeaps, and DescTables
 	- Unfortunately, we can't rely on the Validation Layer for this. We need to monitor and maintain our own state of the CmdList (bleh!)
 - Stop the saving and loading of shaders from continually adding a new line to the end of the files
@@ -9,7 +13,6 @@
 - Add ability to export a C++ project (or maybe just a single .cpp file)
 - Add ability to export an Unreal RHI .cpp file
 - Add ability to export a Unity Scriptable Render Pipeline .cs file
-- DXGI Format feature support grid
 - Improved Matrix support
 	- 4 rows of float4s instead of one row of 16 floats
 	- Matrix widgets that visualize view frustums (projection) and eye look at vectors (view)
@@ -20,14 +23,11 @@
 - Play/Stop button
 	- Resets time
 - Deterministic serialization
-	- Sort the resouces by GUID before saving
+	- Sort the resources by GUID before saving
 		- How will this affect the sorting in the Resources window?
-- Add a Hex Editor mode to the Buffer Data editor
 - Add a simple image editor to the Buffer Data editor
 	- Single pixel color at a time
-- Mouse input
-	- Relative to main Pipeline window?
-	- Relative to "Render Output" window, SRV window, something else???
+- Add a simple text editor to the Buffer Data editor
 - Detect if the project is unsaved (dirty) and mark it in the title bar
 - Remember window positions, sizes, and open/closed states between runs
 	- Currently it resets Render Output, Render Loop, Log, Resources, and Graphics Features back to their default positions and always opens them
@@ -53,7 +53,6 @@
 	- Perhaps a UWP version to allow Pipline to run on retail Xboxes
 	- Otherwise a "native" Xbox platform target that requires a devkit (not many users)
 	- How do you save and "share" your projects?
-- Keyboard input
 - Gamepad input
 - Fix all compiler warnings
 - Remove DirectXMesh
@@ -64,6 +63,8 @@
 	- Perhaps a new parent that holds multiple actions, where each parent runs on its own thread
 - Loop Actions
 	- Actions that perform a list of Actions a given number of times
+- Branch Actions
+	- Actions that excecute if a given statement is true (if and possibly else)
 - "Get/Set Variable" Actions
 	- Actions that get a variable and store it somewhere that other Actions can access somehow
 	- This can get complicated and ugly
