@@ -1,6 +1,6 @@
 ### 0.4.0 - July 4, 2023
 - Added Mouse and Keyboard input support for shaders
-        - Uses the new [GameInput](https://learn.microsoft.com/en-us/gaming/gdk/_content/gc/input/overviews/input-overview) API from Microsoft (which replaces XInput)
+	- Uses the new [GameInput](https://learn.microsoft.com/en-us/gaming/gdk/_content/gc/input/overviews/input-overview) API from Microsoft (which replaces XInput)
 - Added the _Format Feature Support_ window to show all of the DXGI formats and their support on the current PC/GPU
 - Added simple hex editor for Buffer Data
 - Added visualization for Descriptor Heaps that shows what descriptors (views) are claiming which heap slots
