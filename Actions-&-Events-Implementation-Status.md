@@ -40,11 +40,11 @@
 - [x] SetDescriptorHeaps
 - [ ] SetGraphicsRoot32BitConstant
 - [ ] SetGraphicsRoot32BitConstants
-- [ ] SetGraphicsRootConstantBufferView
+- [x] SetGraphicsRootConstantBufferView
 - [x] SetGraphicsRootDescriptorTable
-- [ ] SetGraphicsRootShaderResourceView
+- [x] SetGraphicsRootShaderResourceView
 - [x] SetGraphicsRootSignature
-- [ ] SetGraphicsRootUnorderedAccessView
+- [x] SetGraphicsRootUnorderedAccessView
 - [ ] SetMarker (Used by PIX only. Shouldn't be called directly.)
 - [x] SetPipelineState
 - [ ] SetPredication
