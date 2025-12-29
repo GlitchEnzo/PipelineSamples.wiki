@@ -1,3 +1,29 @@
+### 0.5.0 - December 29, 2025
+- Added shader reflection tabs
+- Added button to automatically generate a Root Signature from shader reflection data
+- Updated ImGui from 1.89 WIP (Nov 8, 2022) to 1.92.6 WIP (19255) (Dec 18, 2025)
+- Updated DirectX Agility SDK from 1.606.4 to 1.614.0 to 1.615.1 to 1.618.5
+- Updated GameInput from Microsoft.GDK.PC 230300.10.0.22621.3049 to standalone Microsoft.GameInput 3.1.26100.6879
+- Switched DXC from standalone installation to NuGet package 1.8.2505.32
+- Updated DirectXMesh and DirectXTex from 2022.10.18.1 to 2024.6.5.1 to 2025.3.25.2 to 2025.10.28.1
+- Updated PugiXML from 1.12.0 to 1.15.0
+- Added DirectXTK 2025.10.28.1 to get SimpleMath
+- Renamed "Resources" to "Assets" to prevent confusion with ID3D12Resource
+- Projects that no longer exist will be removed from the Recent Projects list when attempting to load them
+- Added "Save & Compile" button to shader editor
+- Added Clear context menu to the Log window
+- Added User Comment and Error Text to base Object
+- The .ppln project file will now be saved deterministically
+- Added Torus Knot procedural mesh generation
+- Added 2D Compute Shader Drawing template and HLSL helper functions
+	- This includes Hershey font rendering in HLSL
+- Added display of shader compilation errors to the shader editor window
+- Updated project from VS 2019 to VS 2022
+- Added Options12 through Options21 to the Graphics Features window
+- Added Common shaders that are shipped with Pipeline
+- Added lots of validation and safety checks to have better stability
+- Began MAJOR effort to auto-generate all of the enum wrapper, serialization, and ImGui code for every DX12 data type by directly parsing d3d12.h
+
 ### 0.4.0 - July 4, 2023
 - Added Mouse and Keyboard input support for shaders
 	- Uses the new [GameInput](https://learn.microsoft.com/en-us/gaming/gdk/_content/gc/input/overviews/input-overview) API from Microsoft (which replaces XInput)
