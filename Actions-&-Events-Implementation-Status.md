@@ -4,7 +4,7 @@
 - [x] ClearDepthStencilView
 - [x] ClearRenderTargetView
 - [x] ClearState
-- [ ] ClearUnorderedAccessViewFloat
+- [x] ClearUnorderedAccessViewFloat
 - [ ] ClearUnorderedAccessViewUint
 - [x] Close
 - [x] CopyBufferRegion
@@ -16,8 +16,8 @@
 - [x] DrawIndexedInstanced
 - [x] DrawInstanced
 - [ ] EndQuery (Needs BeginQuery to be exposed first.)
-- [ ] ExecuteBundle
-- [ ] ExecuteIndirect (Needs a CommandSignature resource first.)
+- [x] ExecuteBundle
+- [x] ExecuteIndirect
 - [x] IASetIndexBuffer
 - [x] IASetPrimitiveTopology
 - [x] IASetVertexBuffers
@@ -38,7 +38,7 @@
 - [x] SetComputeRootSignature
 - [x] SetComputeRootUnorderedAccessView
 - [x] SetDescriptorHeaps
-- [ ] SetGraphicsRoot32BitConstant
+- [x] SetGraphicsRoot32BitConstant
 - [ ] SetGraphicsRoot32BitConstants
 - [x] SetGraphicsRootConstantBufferView
 - [x] SetGraphicsRootDescriptorTable
@@ -66,21 +66,35 @@
 
 #### CommandList4
 - [ ] BeginRenderPass
-- [ ] EndRenderPass
-- [ ] InitializeMetaCommand
-- [ ] ExecuteMetaCommand  
 - [ ] BuildRaytracingAccelerationStructure
-- [ ] EmitRaytracingAccelerationStructurePostbuildInfo
 - [ ] CopyRaytracingAccelerationStructure
-- [x] SetPipelineState1
 - [x] DispatchRays
+- [ ] EmitRaytracingAccelerationStructurePostbuildInfo
+- [ ] EndRenderPass
+- [ ] ExecuteMetaCommand 
+- [ ] InitializeMetaCommand
+- [x] SetPipelineState1
 
-#### CommandList5        
+#### CommandList5
 - [ ] RSSetShadingRate        
 - [ ] RSSetShadingRateImage
 
-#### CommandList6        
+#### CommandList6
 - [x] DispatchMesh
+
+#### CommandList7
+- [ ] Barrier (Enhanced Barriers)
+
+#### CommandList8
+- [ ] OMSetFrontAndBackStencilRef
+
+#### CommandList9
+- [ ] IASetIndexBufferStripCutValue
+- [ ] RSSetDepthBias
+
+#### CommandList10
+- [ ] DispatchGraph
+- [ ] SetProgram
 
 #### CommandQueue
 - [ ] BeginEvent
@@ -92,4 +106,4 @@
 - [ ] SetMarker
 - [x] Signal (via Fence)
 - [ ] UpdateTileMappings
-- [ ] Wait
+- [ ] Wait (half supported via SignalAndWaitForever hybrid Action)
