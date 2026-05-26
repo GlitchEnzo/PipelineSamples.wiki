@@ -15,6 +15,7 @@
 - [x] Dispatch
 - [x] DrawIndexedInstanced
 - [x] DrawInstanced
+- [ ] EndEvent (Used by PIX only)
 - [ ] EndQuery (Needs BeginQuery to be exposed first.)
 - [x] ExecuteBundle
 - [x] ExecuteIndirect
